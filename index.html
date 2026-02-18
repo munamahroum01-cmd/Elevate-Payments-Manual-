@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elevate Program Manual</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body id="body-click">
+    <div class="stars-container" id="stars-container"></div>
+
+    <div class="logos">
+        <img src="MC GSG logo-02.png" alt="MC GSG logo" class="logo-gsg">
+        <img src="Elevate.png" alt="Elevate logo" class="logo-elevate">
+    </div>
+
+    <!-- Page 1: Home -->
+    <div id="page-1" class="page active">
+        <h1 class="fade-in">Elevate Program</h1>
+        <div class="description fade-in">
+            The Elevate Program at Gaza Sky Geeks is a growth-focused initiative designed to strengthen and scale
+            Palestinian tech companies. It supports businesses through capacity building, marketing and branding
+            support, and market access services, helping them improve internal systems, enhance visibility, and expand
+            into new markets.<br><br>
+            The program targets tech companies in Palestine that are ready to grow, build stronger teams, and increase
+            their competitiveness locally and internationally.
+        </div>
+    </div>
+
+    <!-- Page 2: Headlines (Chart Layout) -->
+    <div id="page-2" class="page">
+        <div class="chart-container">
+            <div class="main-node">Main Interventions</div>
+            <div class="branch-line"></div>
+            <div class="branch-horizontal"></div>
+        </div>
+        <div class="headline-container">
+            <div class="headline-item" onclick="showSubPage('capacity-building')">Capacity Building</div>
+            <div class="headline-item" onclick="showSubPage('marketing-branding')">Marketing and Branding</div>
+            <div class="headline-item" onclick="showSubPage('market-access')">Market Access</div>
+        </div>
+        <button class="contact-btn" onclick="showPage('coordinators')">Contact your Coordinator</button>
+        <div class="back-arrow" onclick="showPage('page-1')">
+            <svg viewBox="0 0 24 24">
+                <path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z" />
+            </svg>
+        </div>
+    </div>
+
+    <!-- Page: Capacity Building -->
+    <div id="capacity-building" class="page sub-page">
+        <h2>Capacity Building</h2>
+        <div class="sub-intervention-container">
+            <div class="sub-item" onclick="showPage('checklist-tth')">Train-To-Hire</div>
+            <div class="sub-item">Upskilling (Tech and Non-Tech)</div>
+            <div class="sub-item">Talent Recovery</div>
+        </div>
+        <div class="disclaimer-note">Kindly note that the supporting documents might be updated following our finance
+            department needs, Elevate team will contact you for clearer requirements.</div>
+        <div class="back-arrow" onclick="showPage('page-2')">
+            <svg viewBox="0 0 24 24">
+                <path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z" />
+            </svg>
+        </div>
+    </div>
+
+    <!-- Checklist Page: Train-To-Hire -->
+    <div id="checklist-tth" class="page">
+        <h2>Train-To-Hire Checklist</h2>
+        <div class="checklist-container">
+            <div class="checklist-item"><span class="check-icon"></span>Payment Request</div>
+            <div class="checklist-item"><span class="check-icon"></span>Commitment Letter for the Intern</div>
+            <div class="checklist-item"><span class="check-icon"></span>Intern's ID</div>
+            <div class="checklist-item"><span class="check-icon"></span>Agreement b/w the company and intern</div>
+            <div class="checklist-item"><span class="check-icon"></span>Proof of payment from the company's side</div>
+            <div class="checklist-item"><span class="check-icon"></span>Proof of receipt from the intern's side</div>
+            <div class="checklist-item"><span class="check-icon"></span>Timesheet for the intern signed from the two
+                parties</div>
+            <div class="checklist-item"><span class="check-icon"></span>Pay slip from the company's end</div>
+        </div>
+        <div class="disclaimer-note">Kindly note that the supporting documents might be updated following our finance
+            department needs, Elevate team will contact you for clearer requirements.</div>
+        <div class="back-arrow" onclick="showPage('capacity-building')">
+            <svg viewBox="0 0 24 24">
+                <path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z" />
+            </svg>
+        </div>
+    </div>
+
+    <!-- Page: Marketing and Branding -->
+    <div id="marketing-branding" class="page sub-page">
+        <h2>Marketing and Branding</h2>
+        <div class="sub-intervention-container">
+            <div class="sub-item">Brand Strategy</div>
+            <div class="sub-item">Digital Presence</div>
+            <div class="sub-item">Global Positioning</div>
+            <div class="sub-item" onclick="showPage('checklist-campaign')">Campaign Sponsorship</div>
+        </div>
+        <div class="disclaimer-note">Kindly note that the supporting documents might be updated following our finance
+            department needs, Elevate team will contact you for clearer requirements.</div>
+        <div class="back-arrow" onclick="showPage('page-2')">
+            <svg viewBox="0 0 24 24">
+                <path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z" />
+            </svg>
+        </div>
+    </div>
+
+    <!-- Checklist Page: Campaign Sponsorship -->
+    <div id="checklist-campaign" class="page">
+        <h2>Campaign Sponsorship Checklist</h2>
+        <div class="checklist-container">
+            <div class="checklist-item"><span class="check-icon"></span>Payment Request</div>
+            <div class="checklist-item"><span class="check-icon"></span>Proof of payment for the campaign platform "Bank
+                Transfer"</div>
+            <div class="checklist-item"><span class="check-icon"></span>Proof of receipt from the campaign platform
+            </div>
+            <div class="checklist-item"><span class="check-icon"></span>Expense report from the platform</div>
+        </div>
+        <div class="disclaimer-note">Kindly note that the supporting documents might be updated following our finance
+            department needs, Elevate team will contact you for clearer requirements.</div>
+        <div class="back-arrow" onclick="showPage('marketing-branding')">
+            <svg viewBox="0 0 24 24">
+                <path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z" />
+            </svg>
+        </div>
+    </div>
+
+    <!-- Page: Market Access -->
+    <div id="market-access" class="page sub-page">
+        <h2>Market Access</h2>
+        <div class="sub-intervention-container">
+            <div class="sub-item" onclick="showPage('checklist-conferences')">Conferences</div>
+            <div class="sub-item">Legal Support</div>
+            <div class="sub-item">C-Suite Advisory</div>
+        </div>
+        <div class="disclaimer-note">Kindly note that the supporting documents might be updated following our finance
+            department needs, Elevate team will contact you for clearer requirements.</div>
+        <div class="back-arrow" onclick="showPage('page-2')">
+            <svg viewBox="0 0 24 24">
+                <path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z" />
+            </svg>
+        </div>
+    </div>
+
+    <!-- Checklist Page: Conferences -->
+    <div id="checklist-conferences" class="page">
+        <h2>Conferences Checklist</h2>
+        <div class="checklist-container">
+            <div class="checklist-item"><span class="check-icon"></span>Payment Request</div>
+            <div class="checklist-item"><span class="check-icon"></span>Participant(s) ID</div>
+            <div class="checklist-item"><span class="check-icon"></span>Transportation in international country</div>
+            <div class="checklist-item"><span class="check-icon"></span>Flight ticket with two offers</div>
+            <div class="checklist-item"><span class="check-icon"></span>Hotel in Amman (if there is)</div>
+            <div class="checklist-item"><span class="check-icon"></span>Hotel in international country</div>
+            <div class="checklist-item"><span class="check-icon"></span>Bridge fees</div>
+            <div class="checklist-item"><span class="check-icon"></span>Jordan Transportation</div>
+            <div class="checklist-item"><span class="check-icon"></span>Conference registration fees (if any)</div>
+            <div class="checklist-item"><span class="check-icon"></span>Conference badge showing participant's name (as
+                proof)</div>
+        </div>
+        <div class="stamped-signed-note">All supporting documents requester must be stamped and signed from the
+            company's end</div>
+        <div class="disclaimer-note">Kindly note that the supporting documents might be updated following our finance
+            department needs, Elevate team will contact you for clearer requirements.</div>
+        <div class="back-arrow" onclick="showPage('market-access')">
+            <svg viewBox="0 0 24 24">
+                <path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z" />
+            </svg>
+        </div>
+    </div>
+
+    <!-- Page: Coordinators -->
+    <div id="coordinators" class="page">
+        <h2>Our Coordinators</h2>
+        <div class="coordinator-container">
+            <!-- Doaa -->
+            <div class="coordinator-card">
+                <img src="Doaa's Photo.jpeg" alt="Doaa Younis">
+                <h3>Doaa' Younis</h3>
+                <p>Phone and WA: +970593344544</p>
+                <p>Email: doaa@gazaskygeeks.com</p>
+            </div>
+            <!-- Muna -->
+            <div class="coordinator-card">
+                <img src="Muna's Photo.JPG" alt="Muna Mahroum">
+                <h3>Muna Mahroum</h3>
+                <p>Phone and WA: +970595933021</p>
+                <p>Email: muna@gazaskygeeks.com</p>
+            </div>
+            <!-- Mohammed -->
+            <div class="coordinator-card">
+                <img src="Mohammed's Photo.JPG" alt="Mohammed Ayesh">
+                <h3>Mohammed Ayesh</h3>
+                <p>Phone: 0593344546</p>
+                <p>Email: ayesh@gazaskygeeks.com</p>
+            </div>
+        </div>
+        <div class="back-arrow" onclick="showPage('page-2')">
+            <svg viewBox="0 0 24 24">
+                <path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z" />
+            </svg>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
