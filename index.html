@@ -11,22 +11,25 @@
 <body id="body-click">
     <div class="stars-container" id="stars-container"></div>
 
-    <div class="logos">
-        <img src="MC GSG logo-02.png" alt="MC GSG logo" class="logo-gsg">
-        <img src="Elevate.png" alt="Elevate logo" class="logo-elevate">
+    <div class="logo-container">
+        <div class="logos">
+            <img src="MC GSG logo-02.png" alt="MC GSG logo" class="logo-gsg">
+            <img src="Elevate.png" alt="Elevate logo" class="logo-elevate">
+        </div>
     </div>
 
     <!-- Page 1: Home -->
     <div id="page-1" class="page active">
-        <h1 class="fade-in">Elevate Program</h1>
-        <div class="description fade-in">
+        <h1 class="fade-in">Elevate Program 2026</h1>
+        <div class="description description-box fade-in">
             The Elevate Program at Gaza Sky Geeks is a growth-focused initiative designed to strengthen and scale
             Palestinian tech companies. It supports businesses through capacity building, marketing and branding
-            support, and market access services, helping them improve internal systems, enhance visibility, and expand
+            support, and market access services, helping them improve internal capacity, enhance visibility, and expand
             into new markets.<br><br>
             The program targets tech companies in Palestine that are ready to grow, build stronger teams, and increase
             their competitiveness locally and internationally.
         </div>
+        <div class="landing-footer fade-in">Payment Requirements Checklists</div>
     </div>
 
     <!-- Page 2: Headlines (Chart Layout) -->
@@ -35,14 +38,25 @@
             <div class="main-node">Main Interventions</div>
             <div class="branch-line"></div>
             <div class="branch-horizontal"></div>
+            <div class="branch-vertical vert-1"></div>
+            <div class="branch-vertical vert-2"></div>
+            <div class="branch-vertical vert-3"></div>
         </div>
         <div class="headline-container">
-            <div class="headline-item" onclick="showSubPage('capacity-building')">Capacity Building</div>
-            <div class="headline-item" onclick="showSubPage('marketing-branding')">Marketing and Branding</div>
-            <div class="headline-item" onclick="showSubPage('market-access')">Market Access</div>
+            <div class="headline-item item-left" onclick="showSubPage('capacity-building', event)">Capacity Building
+            </div>
+            <div class="headline-item item-right" onclick="showSubPage('marketing-branding', event)">Marketing and
+                Branding</div>
+            <div class="headline-item item-left" onclick="showSubPage('market-access', event)">Market Access</div>
         </div>
-        <button class="contact-btn" onclick="showPage('coordinators')">Contact your Coordinator</button>
-        <div class="back-arrow" onclick="showPage('page-1')">
+        <!-- SVG for straight lines on mobile (moved here for coordinate accuracy) -->
+        <svg class="mobile-curves">
+            <path class="curve-path" id="curve1" d="" />
+            <path class="curve-path" id="curve2" d="" />
+            <path class="curve-path" id="curve3" d="" />
+        </svg>
+        <button class="contact-btn" onclick="showPage('coordinators', event)">Contact your Coordinator</button>
+        <div class="back-arrow" onclick="showPage('page-1', event)">
             <svg viewBox="0 0 24 24">
                 <path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z" />
             </svg>
@@ -52,14 +66,16 @@
     <!-- Page: Capacity Building -->
     <div id="capacity-building" class="page sub-page">
         <h2>Capacity Building</h2>
+        <div class="landing-footer fade-in">Payment Requirements Checklists</div>
         <div class="sub-intervention-container">
-            <div class="sub-item" onclick="showPage('checklist-tth')">Train-To-Hire</div>
+            <div class="sub-item" onclick="showPage('checklist-tth', event)">Train-To-Hire</div>
             <div class="sub-item">Upskilling (Tech and Non-Tech)</div>
-            <div class="sub-item">Talent Recovery</div>
+            <div class="sub-item">Talent Recovery <span class="sub-item-note">Exclusive to Gazan Talents.</span></div>
         </div>
         <div class="disclaimer-note">Kindly note that the supporting documents might be updated following our finance
             department needs, Elevate team will contact you for clearer requirements.</div>
-        <div class="back-arrow" onclick="showPage('page-2')">
+
+        <div class="back-arrow" onclick="showPage('page-2', event)">
             <svg viewBox="0 0 24 24">
                 <path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z" />
             </svg>
@@ -69,6 +85,7 @@
     <!-- Checklist Page: Train-To-Hire -->
     <div id="checklist-tth" class="page">
         <h2>Train-To-Hire Checklist</h2>
+        <div class="landing-footer fade-in">Payment Requirements Checklists</div>
         <div class="checklist-container">
             <div class="checklist-item"><span class="check-icon"></span>Payment Request</div>
             <div class="checklist-item"><span class="check-icon"></span>Commitment Letter for the Intern</div>
@@ -82,7 +99,8 @@
         </div>
         <div class="disclaimer-note">Kindly note that the supporting documents might be updated following our finance
             department needs, Elevate team will contact you for clearer requirements.</div>
-        <div class="back-arrow" onclick="showPage('capacity-building')">
+
+        <div class="back-arrow" onclick="showPage('capacity-building', event)">
             <svg viewBox="0 0 24 24">
                 <path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z" />
             </svg>
@@ -92,15 +110,17 @@
     <!-- Page: Marketing and Branding -->
     <div id="marketing-branding" class="page sub-page">
         <h2>Marketing and Branding</h2>
+        <div class="landing-footer fade-in">Payment Requirements Checklists</div>
         <div class="sub-intervention-container">
             <div class="sub-item">Brand Strategy</div>
             <div class="sub-item">Digital Presence</div>
             <div class="sub-item">Global Positioning</div>
-            <div class="sub-item" onclick="showPage('checklist-campaign')">Campaign Sponsorship</div>
+            <div class="sub-item" onclick="showPage('checklist-campaign', event)">Campaign Sponsorship</div>
         </div>
         <div class="disclaimer-note">Kindly note that the supporting documents might be updated following our finance
             department needs, Elevate team will contact you for clearer requirements.</div>
-        <div class="back-arrow" onclick="showPage('page-2')">
+
+        <div class="back-arrow" onclick="showPage('page-2', event)">
             <svg viewBox="0 0 24 24">
                 <path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z" />
             </svg>
@@ -110,6 +130,7 @@
     <!-- Checklist Page: Campaign Sponsorship -->
     <div id="checklist-campaign" class="page">
         <h2>Campaign Sponsorship Checklist</h2>
+        <div class="landing-footer fade-in">Payment Requirements Checklists</div>
         <div class="checklist-container">
             <div class="checklist-item"><span class="check-icon"></span>Payment Request</div>
             <div class="checklist-item"><span class="check-icon"></span>Proof of payment for the campaign platform "Bank
@@ -120,7 +141,8 @@
         </div>
         <div class="disclaimer-note">Kindly note that the supporting documents might be updated following our finance
             department needs, Elevate team will contact you for clearer requirements.</div>
-        <div class="back-arrow" onclick="showPage('marketing-branding')">
+
+        <div class="back-arrow" onclick="showPage('marketing-branding', event)">
             <svg viewBox="0 0 24 24">
                 <path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z" />
             </svg>
@@ -130,14 +152,17 @@
     <!-- Page: Market Access -->
     <div id="market-access" class="page sub-page">
         <h2>Market Access</h2>
+        <div class="landing-footer fade-in">Payment Requirements Checklists</div>
         <div class="sub-intervention-container">
-            <div class="sub-item" onclick="showPage('checklist-conferences')">Conferences</div>
+            <div class="sub-item" onclick="showPage('checklist-conferences', event)">Conferences</div>
             <div class="sub-item">Legal Support</div>
             <div class="sub-item">C-Suite Advisory</div>
+            <div class="sub-item">Elevate Bridge</div>
         </div>
         <div class="disclaimer-note">Kindly note that the supporting documents might be updated following our finance
             department needs, Elevate team will contact you for clearer requirements.</div>
-        <div class="back-arrow" onclick="showPage('page-2')">
+
+        <div class="back-arrow" onclick="showPage('page-2', event)">
             <svg viewBox="0 0 24 24">
                 <path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z" />
             </svg>
@@ -147,6 +172,7 @@
     <!-- Checklist Page: Conferences -->
     <div id="checklist-conferences" class="page">
         <h2>Conferences Checklist</h2>
+        <div class="landing-footer fade-in">Payment Requirements Checklists</div>
         <div class="checklist-container">
             <div class="checklist-item"><span class="check-icon"></span>Payment Request</div>
             <div class="checklist-item"><span class="check-icon"></span>Participant(s) ID</div>
@@ -160,11 +186,12 @@
             <div class="checklist-item"><span class="check-icon"></span>Conference badge showing participant's name (as
                 proof)</div>
         </div>
-        <div class="stamped-signed-note">All supporting documents requester must be stamped and signed from the
+        <div class="stamped-signed-note">All the requested supporting documents must be stamped and signed from the
             company's end</div>
         <div class="disclaimer-note">Kindly note that the supporting documents might be updated following our finance
             department needs, Elevate team will contact you for clearer requirements.</div>
-        <div class="back-arrow" onclick="showPage('market-access')">
+
+        <div class="back-arrow" onclick="showPage('market-access', event)">
             <svg viewBox="0 0 24 24">
                 <path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z" />
             </svg>
@@ -197,7 +224,8 @@
                 <p>Email: ayesh@gazaskygeeks.com</p>
             </div>
         </div>
-        <div class="back-arrow" onclick="showPage('page-2')">
+
+        <div class="back-arrow" onclick="showPage('page-2', event)">
             <svg viewBox="0 0 24 24">
                 <path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z" />
             </svg>
